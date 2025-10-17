@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YOLO Prediction Results</title>
+</head>
+<body>
+    <h2>Prediction Results</h2>
+    <a href="/">← Back</a>
+    <div style="display: flex; flex-wrap: wrap;">
+        {% for img in images %}
+        <div style="margin: 10px; border: 1px solid #ccc; padding: 10px;">
+            <h4>{{ img.orig.split('/')[-1] }}</h4>
+            <div style="display: flex;">
+                <div style="margin-right: 10px;">
+                    <p>Original</p>
+                    <img src="/{{ img.orig }}" width="300">
+                </div>
+                <div>
+                    <p>Prediction</p>
+                    <img src="/{{ img.pred }}" width="300">
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
