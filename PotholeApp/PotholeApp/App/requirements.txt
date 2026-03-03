@@ -1,2 +1,4 @@
-PyQt5
+flask
 ultralytics
+opencv-python
+PyQt5

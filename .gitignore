@@ -205,3 +205,14 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# YOLO & App specific
+uploads/             # Không nên lưu ảnh gốc người dùng upload lên Git
+runs/                # Thư mục kết quả dự đoán (rất nặng và thay đổi liên tục)
+model/*.pt           # File trọng số model YOLO (thường rất nặng >50MB)
+model/*.onnx         # Các định dạng export khác của model
+
+# OS specific (Đặc biệt quan trọng nếu bạn dùng OneDrive/Windows)
+Thumbs.db
+Desktop.ini
+.DS_Store
