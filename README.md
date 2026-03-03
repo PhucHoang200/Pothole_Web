@@ -37,8 +37,7 @@ PotholeApp/
 ### 1. Tải dự án về máy
 
 ```bash
-git clone https://github.com/username/pothole-detection-flask.git
-cd pothole-detection-flask
+git clone https://github.com/PhucHoang200/Pothole_Web.git
 
 ```
 
@@ -46,6 +45,7 @@ cd pothole-detection-flask
 
 ```bash
 python -m venv venv
+
 # Windows
 .\venv\Scripts\activate
 # Linux/macOS
